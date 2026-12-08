@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ESPN Bowl Pick-em 2026–27</title>
+<meta name="claude:search" content="Interactive college football bowl pick-em for the 2026–27 season. Lists every bowl and College Football Playoff game with teams, mascots, date, time and TV channel, lets six players (Bret, Cyndi, Dan, Anne, Matt, Josie) make picks, records winners, marks picks right or wrong and keeps a leaderboard at one point per correct pick. Also called a bowl pool or bowl challenge.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d1d1b;--mut:#6b6a64;--line:#e2e0d8;--acc:#b3202a;--ok:#1f7a3d;--okbg:#e3f4e8;--bad:#b3202a;--badbg:#fbe6e7;--chip:#ecebe4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16161a;--card:#202026;--ink:#ecebe6;--mut:#a09f98;--line:#33333b;--acc:#ef5b64;--ok:#6fd08d;--okbg:#17301f;--bad:#ff8087;--badbg:#3a1c1f;--chip:#2c2c34;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16161a;--card:#202026;--ink:#ecebe6;--mut:#a09f98;--line:#33333b;--acc:#ef5b64;--ok:#6fd08d;--okbg:#17301f;--bad:#ff8087;--badbg:#3a1c1f;--chip:#2c2c34;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:16px 14px 60px}
+h1{margin:4px 0 2px;font-size:24px}
+.sub{color:var(--mut);margin:0 0 14px;font-size:13px}
+.lb{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin-bottom:14px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.p.lead{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.p b{display:block;font-size:13px;color:var(--mut)}
+.p .n{font-size:28px;font-weight:700}
+.p small{color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:12px}
+.bar button,.bar summary{background:var(--chip);color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.bar button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.bar input{flex:1;min-width:140px;padding:7px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:13px}
+h2{font-size:14px;margin:20px 0 8px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.g{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:10px}
+.g.cfp{border-left:4px solid var(--acc)}
+.m{font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 10px}
+.m b{color:var(--ink)}
+.t{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:8px 0;font-size:16px;font-weight:600}
+.t .v{font-weight:400;color:var(--mut);font-size:13px}
+.tm{display:inline-flex;align-items:center;gap:8px}.lg{width:38px;height:38px;object-fit:contain;flex:none}.tx{display:flex;flex-direction:column;line-height:1.25}.mt{font-size:12px;font-weight:400;color:var(--mut)}.ap{color:var(--acc)}.fb{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:var(--chip);color:var(--mut);font-size:12px;font-weight:700}
+.tm small{font-weight:400;color:var(--mut)}
+.tm i{font-style:normal;font-size:11px;background:var(--chip);border-radius:4px;padding:1px 5px;margin-right:4px}
+.tm.won{color:var(--ok)}
+.tm.tbd{color:var(--mut);font-weight:500;font-style:italic}
+.w{display:flex;align-items:center;gap:8px;font-size:13px;margin-bottom:8px;flex-wrap:wrap}
+select{max-width:100%;padding:5px 6px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:13px}
+.ps{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:6px}
+.pc{border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:12px}
+.pc label{display:block;color:var(--mut);margin-bottom:3px}
+.pc select{width:100%}
+.pc .r{margin-top:4px;font-weight:700;min-height:16px}
+.pc.ok{background:var(--okbg);border-color:var(--ok)}.pc.ok .r{color:var(--ok)}
+.pc.no{background:var(--badbg);border-color:var(--bad)}.pc.no .r{color:var(--bad)}
+.empty{color:var(--mut);text-align:center;padding:30px}
+details textarea{width:100%;height:110px;margin-top:8px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:12px monospace}
+.note{font-size:12px;color:var(--mut);margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>🏈 ESPN Bowl Pick-em 2026–27</h1>
+<p class="sub" id="sub"></p>
+<div class="lb" id="lb"></div>
+<div class="bar">
+<button data-f="all" class="on">All</button><button data-f="open">Not final</button><button data-f="final">Final</button><button data-f="cfp">Playoff</button>
+<button id="tz">Times: ET</button>
+<input id="q" type="search" placeholder="Search bowl, team, channel…">
+</div>
+<div id="list"></div>
+<details class="bar" id="tools" style="display:block" open><summary>Edit tools</summary>
+<p class="note">Edit mode: enter picks and winners above (saved as a draft in this browser). When ready, press Export, copy the text, paste it over everything in data.json on GitHub and commit. Everyone’s page refreshes within a minute.</p>
+<textarea id="io" spellcheck="false"></textarea>
+<div style="margin-top:6px;display:flex;gap:6px"><button id="ex">Export</button><button id="im">Import</button><button id="dr">Discard draft</button></div>
+</details>
+<p class="note">Schedule from CBS Sports (finalized Dec. 6, 2026). Logos, records, conferences and AP rankings from NCAA.com (standings updated Dec. 6; AP poll through games of Dec. 5); records are final regular-season records. *South Carolina State and Prairie View A&amp;M are FCS teams not in NCAA.com’s FBS standings; their records come from other news reports. All kickoffs shown in Eastern unless toggled to Pacific. Playoff matchups fill in automatically as you record winners; until then, picks for a playoff game can be any team that could still reach it.</p>
+</div>
+<script>
+const P=["Bret","Cyndi","Dan","Anne","Matt","Josie"];
+const CFP=new Set(["r1","r2","r3","r4","fie","cot","pea","ros","ora","sug","nc"]);
+const RAW=`cel;2026-12-12;1200;Celebration Bowl;ABC;South Carolina State;Prairie View A&M
+sal;2026-12-15;1730;Salute to Veterans Bowl;ESPN;Kennesaw State;Tulsa
+fri;2026-12-15;2100;Frisco Football Classic;ESPN;North Texas;Buffalo
+sj;2026-12-16;1930;San Juan Bowl;CBS Sports Network;Fresno State;South Alabama
+bo;2026-12-18;1100;Boca Raton Bowl;ESPN;UConn;FAU
+gas;2026-12-18;1430;Gasparilla Bowl;ESPN;Alabama;Cincinnati
+r1;2026-12-18;2000;CFP First Round;ESPN;Indiana;BYU
+r2;2026-12-19;1200;CFP First Round;ABC/ESPN;Iowa;Tennessee
+r3;2026-12-19;1530;CFP First Round;TNT/truTV/HBO Max;Boise State;Texas
+r4;2026-12-19;1930;CFP First Round;TNT/truTV/HBO Max;Texas Tech;Miami
+myr;2026-12-21;1100;Myrtle Beach Bowl;ESPN;Appalachian State;Middle Tennessee
+pot;2026-12-21;1430;Potato Bowl;ESPN;Texas State;Western Michigan
+pr;2026-12-22;1330;Puerto Rico Bowl;ESPN;Miami (OH);Delaware
+cure;2026-12-22;1700;Cure Bowl;ESPN;Toledo;Georgia Southern
+ind;2026-12-22;2030;Independence Bowl;ESPN;Washington;Arizona State
+no;2026-12-23;1400;New Orleans Bowl;ESPN;Louisiana;Jacksonville State
+afb;2026-12-23;1730;Armed Forces Bowl;ESPN;Air Force;UTSA
+poi;2026-12-23;1930;Poinsettia Bowl;CW Network;Oregon State;Stanford
+frb;2026-12-23;2100;Frisco Bowl;ESPN;Liberty;New Mexico
+nm;2026-12-24;1430;New Mexico Bowl;ESPN;Tulane;Wyoming
+haw;2026-12-24;1900;Hawai’i Bowl;ESPN;San Diego State;UNLV
+pin;2026-12-26;1200;Pinstripe Bowl;ABC;Virginia;Northwestern
+fen;2026-12-26;1400;Fenway Bowl;ESPN;Pitt;James Madison
+may;2026-12-26;1530;Mayo Bowl;ABC;Illinois;North Carolina
+v68;2026-12-26;1730;68 Ventures Bowl;ESPN;Marshall;Central Michigan
+cac;2026-12-26;1930;Cactus Bowl;ABC;Minnesota;UCF
+mil;2026-12-28;1400;Military Bowl;ESPN;Army;Virginia Tech
+hol;2026-12-28;1700;Holiday Bowl;CW Network;Duke;Arizona
+bir;2026-12-29;1400;Birmingham Bowl;ESPN;East Carolina;South Carolina
+pop;2026-12-29;1730;Pop-Tarts Bowl;ESPN;Oklahoma State;Clemson
+ala;2026-12-29;2100;Alamo Bowl;ESPN;Oregon;Houston
+gat;2026-12-30;1130;Gator Bowl;ESPN;Louisville;Auburn
+fie;2026-12-30;1930;Fiesta Bowl (CFP Quarterfinal);TNT/truTV/HBO Max;Utah;W:r4
+mus;2026-12-30;1500;Music City Bowl;ESPN;Penn State;Kentucky
+rel;2026-12-31;1200;ReliaQuest Bowl;ESPN;Florida;Nebraska
+sun;2026-12-31;1400;Old El Paso Sun Bowl;CBS;UCLA;SMU
+lv;2026-12-31;1545;Las Vegas Bowl;ESPN;USC;Ole Miss
+tex;2026-12-31;1930;Texas Bowl;ESPN;Missouri;Baylor
+cot;2027-01-01;1200;Cotton Bowl (CFP Quarterfinal);TNT/truTV/HBO Max;Notre Dame;W:r2
+pea;2027-01-01;1600;Peach Bowl (CFP Quarterfinal);ABC/ESPN;Georgia;W:r1
+ros;2027-01-01;2000;Rose Bowl (CFP Quarterfinal);ABC/ESPN;Wake Forest;W:r3
+cit;2027-01-02;1200;Citrus Bowl;ABC;Oklahoma;Wisconsin
+fr;2027-01-02;1530;First Responder Bowl;ABC;Memphis;Louisiana Tech
+az;2027-01-02;1630;Arizona Bowl;CW Network;Ohio;North Dakota State
+lib;2027-01-02;1930;Liberty Bowl;ABC;LSU;Iowa State
+ora;2027-01-14;1930;Orange Bowl (CFP Semifinal);TNT/truTV/HBO Max;W:ros;W:pea
+sug;2027-01-15;1930;Sugar Bowl (CFP Semifinal);ABC/ESPN;W:fie;W:cot
+nc;2027-01-25;1930;CFP National Championship;ABC;W:ora;W:sug`;
+const G={},L=[];
+RAW.split("\n").forEach(l=>{const[id,d,t,bowl,tv,a,b]=l.split(";");const g={id,d,t:+t.slice(0,2)*60+ +t.slice(2),bowl,tv,a,b};G[id]=g;L.push(g)});
+L.sort((x,y)=>x.d<y.d?-1:x.d>y.d?1:x.t-y.t);
+let S={teams:{"South Alabama":{"mascot":"Jaguars","logo":"south-ala","conf":"Sun Belt","rec":"7-5","cr":"5-3"},"Fresno State":{"mascot":"Bulldogs","logo":"fresno-st","conf":"Pac-12","rec":"6-6","cr":"3-4"},"Kennesaw State":{"mascot":"Owls","logo":"kennesaw-st","conf":"CUSA","rec":"6-6","cr":"5-3"},"Tulsa":{"mascot":"Golden Hurricane","logo":"tulsa","conf":"American","rec":"7-5","cr":"4-4"},"North Texas":{"mascot":"Mean Green","logo":"north-texas","conf":"American","rec":"8-5","cr":"6-2"},"Buffalo":{"mascot":"Bulls","logo":"buffalo","conf":"MAC","rec":"9-4","cr":"7-1"},"UConn":{"mascot":"Huskies","logo":"uconn","conf":"FBS Independent","rec":"7-5"},"FAU":{"mascot":"Owls","logo":"fla-atlantic","conf":"American","rec":"8-4","cr":"5-3"},"Alabama":{"mascot":"Crimson Tide","logo":"alabama","conf":"SEC","rec":"9-3","cr":"6-3","ap":13},"Cincinnati":{"mascot":"Bearcats","logo":"cincinnati","conf":"Big 12","rec":"6-6","cr":"3-6"},"Indiana":{"mascot":"Hoosiers","logo":"indiana","conf":"Big Ten","rec":"11-2","cr":"7-2","ap":8,"seed":9},"BYU":{"mascot":"Cougars","logo":"byu","conf":"Big 12","rec":"10-2","cr":"7-2","ap":10,"seed":8},"Iowa":{"mascot":"Hawkeyes","logo":"iowa","conf":"Big Ten","rec":"10-2","cr":"7-2","ap":11,"seed":11},"Tennessee":{"mascot":"Volunteers","logo":"tennessee","conf":"SEC","rec":"10-2","cr":"7-2","ap":7,"seed":6},"Boise State":{"mascot":"Broncos","logo":"boise-st","conf":"Pac-12","rec":"11-2","cr":"6-1","ap":21,"seed":12},"Texas":{"mascot":"Longhorns","logo":"texas","conf":"SEC","rec":"10-3","cr":"7-2","ap":5,"seed":5},"Texas Tech":{"mascot":"Red Raiders","logo":"texas-tech","conf":"Big 12","rec":"11-2","cr":"8-1","ap":9,"seed":10},"Miami":{"mascot":"Hurricanes","logo":"miami-fl","conf":"ACC","rec":"11-2","cr":"9-0","ap":6,"seed":7},"Appalachian State":{"mascot":"Mountaineers","logo":"appalachian-st","conf":"Sun Belt","rec":"7-5","cr":"4-4"},"Middle Tennessee":{"mascot":"Blue Raiders","logo":"middle-tenn","conf":"CUSA","rec":"7-5","cr":"5-3"},"Texas State":{"mascot":"Bobcats","logo":"texas-st","conf":"Pac-12","rec":"7-5","cr":"5-2"},"Western Michigan":{"mascot":"Broncos","logo":"western-mich","conf":"MAC","rec":"8-4","cr":"6-2"},"Miami (OH)":{"mascot":"RedHawks","logo":"miami-oh","conf":"MAC","rec":"8-4","cr":"6-2"},"Delaware":{"mascot":"Blue Hens","logo":"delaware","conf":"CUSA","rec":"6-6","cr":"4-4"},"Toledo":{"mascot":"Rockets","logo":"toledo","conf":"MAC","rec":"11-2","cr":"7-1"},"Georgia Southern":{"mascot":"Eagles","logo":"ga-southern","conf":"Sun Belt","rec":"9-4","cr":"7-1"},"Washington":{"mascot":"Huskies","logo":"washington","conf":"Big Ten","rec":"8-4","cr":"5-4","ap":19},"Arizona State":{"mascot":"Sun Devils","logo":"arizona-st","conf":"Big 12","rec":"6-6","cr":"4-5"},"Louisiana":{"mascot":"Ragin’ Cajuns","logo":"la-lafayette","conf":"Sun Belt","rec":"9-3","cr":"6-2"},"Jacksonville State":{"mascot":"Gamecocks","logo":"jacksonville-st","conf":"CUSA","rec":"10-3","cr":"7-1"},"Air Force":{"mascot":"Falcons","logo":"air-force","conf":"Mountain West","rec":"9-3","cr":"5-3"},"UTSA":{"mascot":"Roadrunners","logo":"utsa","conf":"American","rec":"11-2","cr":"7-1"},"Oregon State":{"mascot":"Beavers","logo":"oregon-st","conf":"Pac-12","rec":"7-5","cr":"4-3"},"Stanford":{"mascot":"Cardinal","logo":"stanford","conf":"ACC","rec":"7-5","cr":"5-4"},"Liberty":{"mascot":"Flames","logo":"liberty","conf":"CUSA","rec":"11-2","cr":"8-0"},"New Mexico":{"mascot":"Lobos","logo":"new-mexico","conf":"Mountain West","rec":"11-2","cr":"7-1","ap":25},"Tulane":{"mascot":"Green Wave","logo":"tulane","conf":"American","rec":"6-6","cr":"4-4"},"Wyoming":{"mascot":"Cowboys","logo":"wyoming","conf":"Mountain West","rec":"7-5","cr":"6-2"},"San Diego State":{"mascot":"Aztecs","logo":"san-diego-st","conf":"Pac-12","rec":"6-7","cr":"5-2"},"UNLV":{"mascot":"Rebels","logo":"unlv","conf":"Mountain West","rec":"8-4","cr":"6-2"},"Virginia":{"mascot":"Cavaliers","logo":"virginia","conf":"ACC","rec":"7-5","cr":"5-4"},"Northwestern":{"mascot":"Wildcats","logo":"northwestern","conf":"Big Ten","rec":"7-5","cr":"4-5"},"Pitt":{"mascot":"Panthers","logo":"pittsburgh","conf":"ACC","rec":"6-6","cr":"3-6"},"James Madison":{"mascot":"Dukes","logo":"james-madison","conf":"Sun Belt","rec":"9-3","cr":"6-2"},"Illinois":{"mascot":"Fighting Illini","logo":"illinois","conf":"Big Ten","rec":"6-6","cr":"4-5"},"North Carolina":{"mascot":"Tar Heels","logo":"north-carolina","conf":"ACC","rec":"6-6","cr":"3-5"},"Marshall":{"mascot":"Thundering Herd","logo":"marshall","conf":"Sun Belt","rec":"7-5","cr":"4-4"},"Central Michigan":{"mascot":"Chippewas","logo":"central-mich","conf":"MAC","rec":"6-6","cr":"4-4"},"Minnesota":{"mascot":"Golden Gophers","logo":"minnesota","conf":"Big Ten","rec":"6-6","cr":"4-5"},"UCF":{"mascot":"Knights","logo":"ucf","conf":"Big 12","rec":"6-6","cr":"4-5"},"Army":{"mascot":"Black Knights","logo":"army","conf":"American","rec":"6-5","cr":"5-3"},"Virginia Tech":{"mascot":"Hokies","logo":"virginia-tech","conf":"ACC","rec":"6-6","cr":"3-6"},"Duke":{"mascot":"Blue Devils","logo":"duke","conf":"ACC","rec":"7-5","cr":"4-5"},"Arizona":{"mascot":"Wildcats","logo":"arizona","conf":"Big 12","rec":"9-3","cr":"6-3","ap":14},"East Carolina":{"mascot":"Pirates","logo":"east-carolina","conf":"American","rec":"7-5","cr":"5-3"},"South Carolina":{"mascot":"Gamecocks","logo":"south-carolina","conf":"SEC","rec":"6-6","cr":"4-5"},"Oklahoma State":{"mascot":"Cowboys","logo":"oklahoma-st","conf":"Big 12","rec":"8-4","cr":"6-3"},"Clemson":{"mascot":"Tigers","logo":"clemson","conf":"ACC","rec":"8-4","cr":"5-3"},"Oregon":{"mascot":"Ducks","logo":"oregon","conf":"Big Ten","rec":"8-4","cr":"6-3","ap":20},"Houston":{"mascot":"Cougars","logo":"houston","conf":"Big 12","rec":"9-3","cr":"6-3","ap":16},"Louisville":{"mascot":"Cardinals","logo":"louisville","conf":"ACC","rec":"8-4","cr":"7-2"},"Auburn":{"mascot":"Tigers","logo":"auburn","conf":"SEC","rec":"8-4","cr":"5-4","ap":23},"Penn State":{"mascot":"Nittany Lions","logo":"penn-st","conf":"Big Ten","rec":"7-5","cr":"4-5"},"Kentucky":{"mascot":"Wildcats","logo":"kentucky","conf":"SEC","rec":"8-4","cr":"5-4"},"Florida":{"mascot":"Gators","logo":"florida","conf":"SEC","rec":"8-4","cr":"5-4","ap":18},"Nebraska":{"mascot":"Cornhuskers","logo":"nebraska","conf":"Big Ten","rec":"7-5","cr":"4-5"},"UCLA":{"mascot":"Bruins","logo":"ucla","conf":"Big Ten","rec":"10-3","cr":"7-2","ap":15},"SMU":{"mascot":"Mustangs","logo":"smu","conf":"ACC","rec":"7-5","cr":"5-4"},"USC":{"mascot":"Trojans","logo":"southern-california","conf":"Big Ten","rec":"9-3","cr":"6-3","ap":12},"Ole Miss":{"mascot":"Rebels","logo":"ole-miss","conf":"SEC","rec":"8-4","cr":"5-4","ap":24},"Missouri":{"mascot":"Tigers","logo":"missouri","conf":"SEC","rec":"7-5","cr":"4-5"},"Baylor":{"mascot":"Bears","logo":"baylor","conf":"Big 12","rec":"6-6","cr":"4-5"},"Oklahoma":{"mascot":"Sooners","logo":"oklahoma","conf":"SEC","rec":"8-4","cr":"6-3","ap":17},"Wisconsin":{"mascot":"Badgers","logo":"wisconsin","conf":"Big Ten","rec":"8-4","cr":"6-3"},"Memphis":{"mascot":"Tigers","logo":"memphis","conf":"American","rec":"8-4","cr":"5-3"},"Louisiana Tech":{"mascot":"Bulldogs","logo":"louisiana-tech","conf":"Sun Belt","rec":"9-4","cr":"7-1"},"Ohio":{"mascot":"Bobcats","logo":"ohio","conf":"MAC","rec":"8-4","cr":"6-2"},"North Dakota State":{"mascot":"Bison","logo":"north-dakota-st","conf":"Mountain West","rec":"10-3","cr":"6-2"},"LSU":{"mascot":"Tigers","logo":"lsu","conf":"SEC","rec":"7-5","cr":"4-5"},"Iowa State":{"mascot":"Cyclones","logo":"iowa-st","conf":"Big 12","rec":"6-6","cr":"4-5"},"Georgia":{"mascot":"Bulldogs","logo":"georgia","conf":"SEC","rec":"12-1","cr":"8-1","ap":1,"seed":1},"Utah":{"mascot":"Utes","logo":"utah","conf":"Big 12","rec":"13-0","cr":"9-0","ap":2,"seed":2},"Notre Dame":{"mascot":"Fighting Irish","logo":"notre-dame","conf":"FBS Independent","rec":"11-1","ap":3,"seed":3},"Wake Forest":{"mascot":"Demon Deacons","logo":"wake-forest","conf":"ACC","rec":"12-1","cr":"8-1","ap":4,"seed":4},"South Carolina State":{"mascot":"Bulldogs","logo":"south-carolina-st","conf":"MEAC (FCS)","rec":"10-2","src":"other"},"Prairie View A&M":{"mascot":"Panthers","logo":"prairie-view","conf":"SWAC (FCS)","rec":"8-5","src":"other"}},picks:{},win:{},tz:"ET",f:"all",q:""};
+const KEY="bowlpickem2627";const LOGO="https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/";
+const EDIT=location.hash==="#edit";
+try{S.tz=localStorage.getItem("bowltz")==="PT"?"PT":"ET";if(EDIT){const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s&&s.picks){S.picks=s.picks;S.win=s.win||{};S.draft=true}}}catch(e){}
+function save(){try{localStorage.setItem("bowltz",S.tz);if(EDIT)localStorage.setItem(KEY,JSON.stringify({picks:S.picks,win:S.win}))}catch(e){}}
+const e=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function cand(s){if(s.startsWith("W:")){const g=G[s.slice(2)];if(S.win[g.id])return[S.win[g.id]];return[...new Set([...cand(g.a),...cand(g.b)])]}return[s]}
+const opts=g=>[...new Set([...cand(g.a),...cand(g.b)])];
+function ini(n){return n.split(" ").map(w=>(w.match(/[A-Za-z0-9]/)||[""])[0]).join("").slice(0,3).toUpperCase()}
+function lab(s,g){const c=cand(s);if(c.length>1)return`<span class="tm tbd">Winner of ${e(c.join(" / "))}</span>`;const n=c[0],t=S.teams[n]||{};const won=S.win[g.id]===n;
+return`<span class="tm${won?" won":""}">${t.logo?`<img class="lg" loading="lazy" alt="" src="${LOGO+encodeURIComponent(t.logo)}.svg" onerror="var x=document.createElement('span');x.className='lg fb';x.textContent='${ini(n)}';this.replaceWith(x)">`:""}<span class="tx"><span class="nm">${t.seed?`<i>${t.seed}</i>`:""}${e(n)} <small>${e(t.mascot||"")}</small>${won?" 🏆":""}</span><span class="mt">${e(t.conf||"")}${t.rec?" · "+e(t.rec)+(t.src?"*":""):""}${t.cr?" ("+e(t.cr)+" conf)":""}${t.ap?` · <b class="ap">AP #${t.ap}</b>`:""}</span></span></span>`}
+function tm(m){if(S.tz==="PT")m-=180;const h=Math.floor(m/60),mm=m%60;return`${h%12||12}:${String(mm).padStart(2,"0")} ${h<12?"AM":"PM"} ${S.tz}`}
+function dt(d){const[y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"})}
+function sel(vals,cur,attrs){return`<select ${attrs}${EDIT?"":" disabled"}><option value="">—</option>${vals.map(v=>`<option value="${e(v)}"${v===cur?" selected":""}>${e(v)}</option>`).join("")}</select>`}
+function score(){return P.map(p=>{let pts=0,n=0;L.forEach(g=>{if(S.picks[g.id]&&S.picks[g.id][p])n++;if(S.win[g.id]&&S.picks[g.id]&&S.picks[g.id][p]===S.win[g.id])pts++});return{p,pts,n}})}
+function renderLB(){const sc=score(),fin=L.filter(g=>S.win[g.id]).length,top=Math.max(...sc.map(x=>x.pts));
+document.getElementById("lb").innerHTML=[...sc].sort((a,b)=>b.pts-a.pts).map(x=>`<div class="p${fin&&x.pts===top?" lead":""}"><b>${e(x.p)}</b><span class="n">${x.pts}</span> <small>pt${x.pts===1?"":"s"} · ${x.n}/${L.length} picks</small></div>`).join("");
+document.getElementById("sub").textContent=`${L.length} games · ${fin} final · 1 point per correct pick`+(EDIT?" · EDIT MODE":S.upd?" · updated "+S.upd:"")}
+function render(){
+renderLB();
+document.querySelectorAll("[data-f]").forEach(b=>b.classList.toggle("on",b.dataset.f===S.f));
+document.getElementById("tz").textContent="Times: "+S.tz;
+const q=S.q.toLowerCase();let last="",h="";
+L.forEach(g=>{
+const win=S.win[g.id];
+if(S.f==="open"&&win)return;if(S.f==="final"&&!win)return;if(S.f==="cfp"&&!CFP.has(g.id))return;
+const cs=[...cand(g.a),...cand(g.b)],names=cs.join(" ")+" "+cs.map(n=>(S.teams[n]||{}).conf||"").join(" ");
+if(q&&!(g.bowl+" "+g.tv+" "+names).toLowerCase().includes(q))return;
+if(g.d!==last){h+=`<h2>${e(dt(g.d))}</h2>`;last=g.d}
+const o=opts(g),pk=S.picks[g.id]||{};
+h+=`<div class="g${CFP.has(g.id)?" cfp":""}"><div class="m"><b>${e(g.bowl)}</b><span>${tm(g.t)}</span><span>📺 ${e(g.tv)}</span></div>
+<div class="t">${lab(g.a,g)}<span class="v">${g.id[0]==="r"&&g.id.length===2?"at":"vs"}</span>${lab(g.b,g)}</div>
+<div class="w"><b>Winner:</b> ${sel(o,win,`data-g="${g.id}" data-p="w"`)}</div>
+<div class="ps">${P.map(p=>{const v=pk[p];let c="",r="";if(win&&v){c=v===win?" ok":" no";r=v===win?"✓ Correct +1":"✗ Wrong"}else if(win)r="No pick";return`<div class="pc${c}"><label>${e(p)}</label>${sel(o,v,`data-g="${g.id}" data-p="${e(p)}"`)}<div class="r">${r}</div></div>`}).join("")}</div></div>`});
+document.getElementById("list").innerHTML=h||'<div class="empty">No games match.</div>'}
+document.addEventListener("change",ev=>{const t=ev.target;if(!t.dataset||!t.dataset.g)return;const id=t.dataset.g,p=t.dataset.p;
+if(p==="w"){if(t.value)S.win[id]=t.value;else delete S.win[id]}else{S.picks[id]=S.picks[id]||{};if(t.value)S.picks[id][p]=t.value;else delete S.picks[id][p]}
+save();render()});
+document.querySelectorAll("[data-f]").forEach(b=>b.onclick=()=>{S.f=b.dataset.f;render()});
+document.getElementById("tz").onclick=()=>{S.tz=S.tz==="ET"?"PT":"ET";save();render()};
+document.getElementById("q").oninput=ev=>{S.q=ev.target.value;render()};
+document.getElementById("ex").onclick=()=>{const t=document.getElementById("io");t.value="{\n \"updated\": "+JSON.stringify(new Date().toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}))+",\n \"teams\": "+JSON.stringify(S.teams)+",\n \"picks\": "+JSON.stringify(S.picks)+",\n \"win\": "+JSON.stringify(S.win)+"\n}\n";t.select()};
+document.getElementById("dr").onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
+if(!EDIT)document.getElementById("tools").style.display="none";
+document.getElementById("im").onclick=()=>{try{const s=JSON.parse(document.getElementById("io").value);if(s&&typeof s.picks==="object"){S.picks=s.picks;S.win=s.win||{};save();render()}}catch(x){document.getElementById("io").value="Could not read that text."}};
+function load(){fetch("data.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{if(!d)return;if(d.teams)Object.assign(S.teams,d.teams);if(!S.draft&&d.picks){S.picks=d.picks;S.win=d.win||{}}S.upd=d.updated||"";render()}).catch(()=>{})}
+load();
+if(!EDIT){setInterval(load,60000);document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()})}
+addEventListener("hashchange",()=>location.reload());
+render();
+</script>
+</body>
+</html>
